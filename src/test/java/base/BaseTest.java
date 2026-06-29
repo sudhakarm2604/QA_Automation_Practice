@@ -17,47 +17,52 @@ import java.net.URL;
 import java.time.Duration;
 
 public class BaseTest {
-    // ThreadLocal ensures WebDriver is thread-safe for parallel execution
-    protected static ThreadLocal<WebDriver> driver = new ThreadLocal<>();
+	// ThreadLocal ensures WebDriver is thread-safe for parallel execution
+	protected static ThreadLocal<WebDriver> driver = new ThreadLocal<>();
 
-    @BeforeMethod
-    @Parameters({"browser", "gridUrl"})
-    public void setUp(@Optional("chrome") String browser, @Optional("") String gridUrl) throws Exception {
-        WebDriver webDriver;
-        boolean isRemote = gridUrl != null && !gridUrl.isEmpty();
+	@BeforeMethod
+	@Parameters({ "browser", "gridUrl" })
+	public void setUp(@Optional("chrome") String browser, @Optional("") String gridUrl) throws Exception {
+		WebDriver webDriver;
+		boolean isRemote = gridUrl != null && !gridUrl.isEmpty();
 
-        switch (browser.toLowerCase()) {
-            case "firefox":
-                FirefoxOptions firefoxOptions = new FirefoxOptions();
-                webDriver = isRemote ? new RemoteWebDriver(new URL(gridUrl), firefoxOptions) : new FirefoxDriver(firefoxOptions);
-                break;
-            case "edge":
-                EdgeOptions edgeOptions = new EdgeOptions();
-                webDriver = isRemote ? new RemoteWebDriver(new URL(gridUrl), edgeOptions) : new EdgeDriver(edgeOptions);
-                break;
-            case "chrome":
-            default:
-                ChromeOptions chromeOptions = new ChromeOptions();
-         //       chromeOptions.addArguments("--headless");
-       
-                webDriver = isRemote ? new RemoteWebDriver(new URL(gridUrl), chromeOptions) : new ChromeDriver(chromeOptions);
-                break;
-        }
+		switch (browser.toLowerCase()) {
+		case "firefox":
+			FirefoxOptions firefoxOptions = new FirefoxOptions();
 
-        driver.set(webDriver);
-        getDriver().manage().window().maximize();
-        getDriver().manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-    }
+			firefoxOptions.addArguments("--headless");
 
-    public static WebDriver getDriver() {
-        return driver.get();
-    }
+			webDriver = isRemote ? new RemoteWebDriver(new URL(gridUrl), firefoxOptions)
+					: new FirefoxDriver(firefoxOptions);
+			break;
+		case "edge":
+			EdgeOptions edgeOptions = new EdgeOptions();
+			webDriver = isRemote ? new RemoteWebDriver(new URL(gridUrl), edgeOptions) : new EdgeDriver(edgeOptions);
+			break;
+		case "chrome":
+		default:
+			ChromeOptions chromeOptions = new ChromeOptions();
+			chromeOptions.addArguments("--headless");
 
-    @AfterMethod
-    public void tearDown() {
-        if (getDriver() != null) {
-            getDriver().quit();
-            driver.remove();
-        }
-    }
+			webDriver = isRemote ? new RemoteWebDriver(new URL(gridUrl), chromeOptions)
+					: new ChromeDriver(chromeOptions);
+			break;
+		}
+
+		driver.set(webDriver);
+		getDriver().manage().window().maximize();
+		getDriver().manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+	}
+
+	public static WebDriver getDriver() {
+		return driver.get();
+	}
+
+	@AfterMethod
+	public void tearDown() {
+		if (getDriver() != null) {
+			getDriver().quit();
+			driver.remove();
+		}
+	}
 }
