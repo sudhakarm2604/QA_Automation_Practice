@@ -5,16 +5,25 @@
     <listener class-name="utils.TestListener"/>
   </listeners>
   <test thread-count="3" parallel="tests" name="ChromeTest(failed)">
-    <parameter name="browser" value="firefox"/>
+    <parameter name="browser" value="chrome"/>
     <parameter name="gridUrl" value="http://localhost:4444/"/>
     <classes>
       <class name="tests.LoginTest">
         <methods>
           <include name="setUp"/>
           <include name="tearDown"/>
+          <include name="invalidPasswordTest"/>
           <include name="validLoginTest"/>
+          <include name="lockedOutUserTest"/>
         </methods>
       </class> <!-- tests.LoginTest -->
+      <class name="tests.InventoryTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="addItemToCartTest"/>
+        </methods>
+      </class> <!-- tests.InventoryTest -->
     </classes>
   </test> <!-- ChromeTest(failed) -->
 </suite> <!-- Failed suite [CrossBrowserSuite] -->

@@ -38,7 +38,7 @@ public class BaseTest {
             case "chrome":
             default:
                 ChromeOptions chromeOptions = new ChromeOptions();
-                chromeOptions.addArguments("--headless");
+         //       chromeOptions.addArguments("--headless");
        
                 webDriver = isRemote ? new RemoteWebDriver(new URL(gridUrl), chromeOptions) : new ChromeDriver(chromeOptions);
                 break;
