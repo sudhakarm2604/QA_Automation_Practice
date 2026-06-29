@@ -1,0 +1,50 @@
+# .github/workflows/selenium.yml
+
+name: Selenium Tests
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  selenium-tests:
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chrome, firefox]
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: maven
+
+      - name: Verify Browsers
+        run: |
+          google-chrome --version
+          firefox --version
+
+      - name: Run Selenium Tests
+        run: |
+          mvn clean test -Dbrowser=${{ matrix.browser }}
+
+      - name: Upload Test Reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-report-${{ matrix.browser }}
+          path: |
+            target/surefire-reports/
+            target/screenshots/
