@@ -73,6 +73,7 @@ public class BaseTest {
 			getDriver().quit();
 			driver.remove();
 			browserName.remove();
+			System.out.println("Browser is closed and resources are cleaned up.");
 		}
 	}
 }
