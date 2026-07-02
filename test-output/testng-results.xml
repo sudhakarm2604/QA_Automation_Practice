@@ -2,16 +2,16 @@
 <testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-06-29T13:10:53 IST" name="CrossBrowserSuite" finished-at="2026-06-29T13:11:06 IST" duration-ms="13399">
+  <suite started-at="2026-06-29T21:09:58 IST" name="CrossBrowserSuite" finished-at="2026-06-29T21:10:22 IST" duration-ms="23293">
     <groups>
     </groups>
-    <test started-at="2026-06-29T13:10:53 IST" name="ChromeTest" finished-at="2026-06-29T13:11:06 IST" duration-ms="13399">
+    <test started-at="2026-06-29T21:09:58 IST" name="ChromeTest" finished-at="2026-06-29T21:10:22 IST" duration-ms="23293">
       <class name="tests.LoginTest">
-        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@5f9edf14]" started-at="2026-06-29T13:10:57 IST" name="setUp" finished-at="2026-06-29T13:10:59 IST" duration-ms="1708" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@68746f22]" started-at="2026-06-29T21:10:04 IST" name="setUp" finished-at="2026-06-29T21:10:07 IST" duration-ms="3015" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[chrome]]>
+                <![CDATA[firefox]]>
               </value>
             </param>
             <param index="1">
@@ -23,19 +23,19 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="validLoginTest()[pri:1, instance:tests.LoginTest@5f9edf14]" started-at="2026-06-29T13:10:59 IST" name="validLoginTest" finished-at="2026-06-29T13:11:00 IST" duration-ms="920" status="PASS">
+        <test-method signature="validLoginTest()[pri:1, instance:tests.LoginTest@68746f22]" started-at="2026-06-29T21:10:07 IST" name="validLoginTest" finished-at="2026-06-29T21:10:09 IST" duration-ms="1595" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- validLoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@5f9edf14]" started-at="2026-06-29T13:11:00 IST" name="tearDown" finished-at="2026-06-29T13:11:00 IST" duration-ms="750" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@68746f22]" started-at="2026-06-29T21:10:09 IST" name="tearDown" finished-at="2026-06-29T21:10:10 IST" duration-ms="1382" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@5f9edf14]" started-at="2026-06-29T13:11:00 IST" name="setUp" finished-at="2026-06-29T13:11:02 IST" duration-ms="1495" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@68746f22]" started-at="2026-06-29T21:10:10 IST" name="setUp" finished-at="2026-06-29T21:10:14 IST" duration-ms="3443" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[chrome]]>
+                <![CDATA[firefox]]>
               </value>
             </param>
             <param index="1">
@@ -47,19 +47,19 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="invalidPasswordTest()[pri:2, instance:tests.LoginTest@5f9edf14]" started-at="2026-06-29T13:11:02 IST" name="invalidPasswordTest" finished-at="2026-06-29T13:11:03 IST" duration-ms="831" status="PASS">
+        <test-method signature="invalidPasswordTest()[pri:2, instance:tests.LoginTest@68746f22]" started-at="2026-06-29T21:10:14 IST" name="invalidPasswordTest" finished-at="2026-06-29T21:10:15 IST" duration-ms="1287" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- invalidPasswordTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@5f9edf14]" started-at="2026-06-29T13:11:03 IST" name="tearDown" finished-at="2026-06-29T13:11:03 IST" duration-ms="318" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@68746f22]" started-at="2026-06-29T21:10:15 IST" name="tearDown" finished-at="2026-06-29T21:10:16 IST" duration-ms="1010" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@5f9edf14]" started-at="2026-06-29T13:11:03 IST" name="setUp" finished-at="2026-06-29T13:11:05 IST" duration-ms="1614" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@68746f22]" started-at="2026-06-29T21:10:16 IST" name="setUp" finished-at="2026-06-29T21:10:20 IST" duration-ms="3375" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[chrome]]>
+                <![CDATA[firefox]]>
               </value>
             </param>
             <param index="1">
@@ -71,21 +71,21 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="lockedOutUserTest()[pri:3, instance:tests.LoginTest@5f9edf14]" started-at="2026-06-29T13:11:05 IST" name="lockedOutUserTest" finished-at="2026-06-29T13:11:06 IST" duration-ms="1038" status="PASS">
+        <test-method signature="lockedOutUserTest()[pri:3, instance:tests.LoginTest@68746f22]" started-at="2026-06-29T21:10:20 IST" name="lockedOutUserTest" finished-at="2026-06-29T21:10:21 IST" duration-ms="1317" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- lockedOutUserTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@5f9edf14]" started-at="2026-06-29T13:11:06 IST" name="tearDown" finished-at="2026-06-29T13:11:06 IST" duration-ms="245" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@68746f22]" started-at="2026-06-29T21:10:21 IST" name="tearDown" finished-at="2026-06-29T21:10:22 IST" duration-ms="746" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- tests.LoginTest -->
       <class name="tests.InventoryTest">
-        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.InventoryTest@c667f46]" started-at="2026-06-29T13:10:53 IST" name="setUp" finished-at="2026-06-29T13:10:55 IST" duration-ms="2771" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:tests.InventoryTest@51bd8b5c]" started-at="2026-06-29T21:09:58 IST" name="setUp" finished-at="2026-06-29T21:10:02 IST" duration-ms="3850" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[chrome]]>
+                <![CDATA[firefox]]>
               </value>
             </param>
             <param index="1">
@@ -97,11 +97,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="addItemToCartTest()[pri:0, instance:tests.InventoryTest@c667f46]" started-at="2026-06-29T13:10:55 IST" name="addItemToCartTest" finished-at="2026-06-29T13:10:57 IST" duration-ms="1292" status="PASS">
+        <test-method signature="addItemToCartTest()[pri:0, instance:tests.InventoryTest@51bd8b5c]" started-at="2026-06-29T21:10:02 IST" name="addItemToCartTest" finished-at="2026-06-29T21:10:04 IST" duration-ms="1347" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- addItemToCartTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.InventoryTest@c667f46]" started-at="2026-06-29T13:10:57 IST" name="tearDown" finished-at="2026-06-29T13:10:57 IST" duration-ms="350" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.InventoryTest@51bd8b5c]" started-at="2026-06-29T21:10:04 IST" name="tearDown" finished-at="2026-06-29T21:10:04 IST" duration-ms="859" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->

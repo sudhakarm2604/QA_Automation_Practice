@@ -6,7 +6,7 @@
 	</listeners>
 
 	<test name="ChromeTest">
-		<parameter name="browser" value="chrome" />
+		<parameter name="browser" value="firefox" />
 		<parameter name="gridUrl" value="" />
 		<classes>
 			<class name="tests.LoginTest" />

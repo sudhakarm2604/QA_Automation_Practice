@@ -20,10 +20,14 @@ public class BaseTest {
 	// ThreadLocal ensures WebDriver is thread-safe for parallel execution
 	protected static ThreadLocal<WebDriver> driver = new ThreadLocal<>();
 
+	protected static ThreadLocal<String> browserName = new ThreadLocal<>();
+
 	@BeforeMethod
 	@Parameters({ "browser", "gridUrl" })
 	public void setUp(@Optional("chrome") String browser, @Optional("") String gridUrl) throws Exception {
 		WebDriver webDriver;
+
+		browserName.set(browser);
 		boolean isRemote = gridUrl != null && !gridUrl.isEmpty();
 
 		switch (browser.toLowerCase()) {
@@ -52,6 +56,11 @@ public class BaseTest {
 		driver.set(webDriver);
 		getDriver().manage().window().maximize();
 		getDriver().manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+
+	}
+
+	public static String getBrowserName() {
+		return browserName.get();
 	}
 
 	public static WebDriver getDriver() {
@@ -63,6 +72,7 @@ public class BaseTest {
 		if (getDriver() != null) {
 			getDriver().quit();
 			driver.remove();
+			browserName.remove();
 		}
 	}
 }
